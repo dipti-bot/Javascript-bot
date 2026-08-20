@@ -7,3 +7,28 @@ console.table([name,age,isbool])
 
 console.table([typeof age,typeof null,typeof undefined,typeof name,typeof isbool])
 
+// Type Conversion 
+
+let x = '657JH' 
+//  if interger then value like let x = 4 or 9.5 | o/p => 4 or 9.5
+//  if string then value NaN like above example
+//  if null then  value like let x = null | o/p => 0
+//  if undefined then  value like let x = undefined | o/p => NaN
+//  if bool then  value like let x = true or false | o/p => 1 or 0
+
+console.log(x)
+
+let num = Number(x);
+console.log(num)
+console.log(typeof num);
+
+let num2 = Boolean(x)
+console.log(num2)
+console.log(typeof num2);
+ 
+// // // // // // // // // // Operation// // // // // // // // // // // // // // // 
+
+// Arithmatic = +,-,*,**,/,% 
+// Bitwise = &&, ||,| 
+// Conditional  = > , < , >=, <= 
+// Relational = == ,!=, +=, -=, *=, /=, %= 
