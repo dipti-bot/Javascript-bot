@@ -28,7 +28,23 @@ console.log(typeof num2);
  
 // // // // // // // // // // Operation// // // // // // // // // // // // // // // 
 
-// Arithmatic = +,-,*,**,/,% 
-// Bitwise = &&, ||,| 
-// Conditional  = > , < , >=, <= 
-// Relational = == ,!=, +=, -=, *=, /=, %= 
+// Arithmetic   = +, -, *, /, %
+// Bitwise      = &, |, ^, ~, <<, >>
+// Logical      = &&, ||, !
+// Relational   = >, <, >=, <=, ==, !=
+// Assignment   = =, +=, -=, *=, /=, %=
+
+
+console.log('1'+1+1)
+console.log(1+1+'1' + 3+1)
+
+//postfix 
+let number = 3;
+const y = number++;
+
+console.log(`x:${number}, y:${y}`);
+// prefix 
+let a = 3;
+const b = ++a;
+
+console.log(`a:${a}, b:${b}`);
